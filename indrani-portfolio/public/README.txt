@@ -1,0 +1,1 @@
+Add your portrait photo to this folder and name it profile.jpg. Replace ADD_YOUR_LINKEDIN_URL in src/App.jsx with your real LinkedIn profile URL. Review all project details before publishing.
